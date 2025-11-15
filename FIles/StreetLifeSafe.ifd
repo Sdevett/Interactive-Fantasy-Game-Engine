@@ -1,0 +1,713 @@
+% StreetLife Simulator 
+<game>
+
+    <ptype>hpsp</ptype>
+
+    <links>
+        <linkset>1,1,1,1</linkset>
+        <linkset>2,3,4,7</linkset>
+        <linkset>3,3,4,7</linkset>
+        <linkset>9,4,5,3</linkset>
+        <linkset>10,6,12,4</linkset>
+        <linkset>5,6,13,6</linkset>
+        <linkset>7,7,3,7</linkset>
+        <linkset>16,8,8,12</linkset>
+        <linkset>9,4,9,9</linkset>
+        <linkset>10,5,10,10</linkset>
+        <linkset>11,11,11,11</linkset>
+        <linkset>15,15,8,5</linkset>
+        <linkset>13,13,13,6</linkset>
+        <linkset>14,14,14,14</linkset>
+        <linkset>15,15,15,15</linkset>
+        <linkset>16,8,16,16</linkset>
+        <linkset>17,18,17,17</linkset>
+        <linkset>20,18,19,17</linkset>
+        <linkset>19,19,19,19</linkset>
+        <linkset>20,20,20,20</linkset>
+        <linkset>21,21,21,21</linkset>
+    </links>
+
+% Area 
+
+    % Area 1 (Asylum) (start)
+    <area>
+        <desc>A white room. 4 walls. There is no way out that you can see.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>1</items>
+    </area>
+
+    % Area 2 (free at last)
+    <area>
+        <desc>The sky is purple. The trees are blue. You are either in a fantasy world, or high as a kite.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 3 (Street 0)
+    <area>
+        <desc>To the east and west are more streets. South is a busy road.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2</items>
+    </area>
+
+    % Area 4 (Street 1)
+    <area>
+        <desc>To the east and west are more streets. South is a busy road. North is Crime Alley.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 5 (Street 2)
+    <area>
+        <desc>To the west is a bridge. To the south and east are more streets. North is a morgue.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2</items>
+    </area>
+
+    % Area 6 (Street 3)
+    <area>
+        <desc>To the west is an overpass bridge. To the east and south are busy roads. North is more streets.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2</items>
+    </area>
+
+    % Area 7 (Street 4)
+    <area>
+        <desc>To the north is a home. To the south and east is a busy road. To the west is more streets.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2</items>
+    </area>
+
+    % Area 8 (Street 5)
+    <area>
+        <desc>To the west and south are busy roads. To the north is a bank. To the east is a bridge.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2</items>
+    </area>
+
+    % Area 9 (Crime Alley)
+    <area>
+        <desc>It's a dark and damp alleyway. You can see people crouched in the shadows nearby.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>2,2,2</items>
+    </area>
+
+    % Area 10 (Morgue)
+    <area>
+        <desc>It is an oddly populated morgue. You see a large number of people lined up to talk to the mortician.</desc>
+        <feats>0,0</feats>
+        <shop>1</shop>
+        <items>3</items>
+    </area>
+
+    % Area 11 (Home)
+    <area>
+        <desc>Congratulations, you beat homelessness.</desc>
+        <feats>0,1</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 12 (Bridge-Over)
+    <area>
+        <desc>You see some people in the area. Off in the distance is a large tower. To the east and west are more streets.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 13 (Bridge-Under/ Black Market) 
+    <area>
+        <desc>There are plenty of "vendors" selling various items in the area.</desc>
+        <feats>0,0</feats>
+        <shop>2</shop>
+        <items>4</items>
+    </area>
+
+    % Area 14 (Road Death)
+    <area>
+        <desc>You chose to enter a busy highway and have been immediately run over.</desc>
+        <feats>1,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 15 (Bridge Death) 
+    <area>
+        <desc>You hit the ground hard. There is no freedom here.</desc>
+        <feats>1,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 16 (Bank) 
+    <area>
+        <desc>Its is a busy bank building. There are large vault doors in the back - very tempting.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items>5</items>
+    </area>
+
+    % Area 17 (Vault)
+    <area>
+        <desc>You immediately start shoveling gold bars into your backpack. You are the richest homeless man alive. You can hear sirens in the distance - best get a move on.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 18 (Back Alley)
+    <area>
+        <desc>You enter a back alley and hear sirens all around. There are 2 paths in front of you, left and up. Do you go left, or up.</desc>
+        <feats>0,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 19 (Police Raid)
+    <area>
+        <desc>You choose the left path and get tackled by a police man. Your life of crime is over, and all you children are taken.</desc>
+        <feats>1,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 20 (Escape) 
+    <area>
+        <desc>You decide to move up. There is a random car in front of you. You hop in the car and drive away. Congratulations, you have beat homelessness.</desc>
+        <feats>0,1</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+    % Area 21 (Meth Death) 
+    <area>
+        <desc>There are gummy bears all around you. You get mauled to death.</desc>
+        <feats>1,0</feats>
+        <shop>0</shop>
+        <items></items>
+    </area>
+
+% Items 
+
+    % Item 1 - Heroin
+    <item>
+        <use>
+            <name>Heroin</name>
+            <desc>The way out.</desc>
+            <value>
+                <type>Children</type>
+                <amount>500</amount>
+            </value>
+            <actmess>The world looks crazy.</actmess>
+            <actar>1</actar>
+            <rule>1,d,2</rule>
+        </use>
+    </item>
+
+      % Item 2 - Homeless Child
+  <item>
+    <basic>
+      <name>Homeless Child</name>
+      <desc>He says his name is Billy. You do not believe him.</desc>
+      <value>
+        <type>Human Chunks</type>
+        <amount>2</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 3 - Severed Arm
+  <item>
+    <basic>
+      <name>Severed Arm</name>
+      <desc>It is an adult human arm.</desc>
+      <value>
+        <type>Children</type>
+        <amount>4</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 4 - Cardboard House
+  <item>
+    <basic>
+      <name>Cardboard House</name>
+      <desc>Some person's house. It reminds you of your own.</desc>
+      <value>
+        <type>Children</type>
+        <amount>2</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 5 - Broken Pen
+  <item>
+    <basic>
+      <name>Broken Pen</name>
+      <desc>It is broken.</desc>
+      <value>
+        <type>Children</type>
+        <amount>1</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 6 - USD$
+  <item>
+    <consume>
+      <name>USD</name>
+      <desc>A single crumpled up US Dollar.</desc>
+      <value>
+        <type>Children</type>
+        <amount>5</amount>
+      </value>
+      <actmess>You are choosing to use money in an area with a prostitute. Woohoo…</actmess>
+      <actar>12</actar> 
+      <effect>-20,0</effect> 
+      <effect>0,10</effect> 
+    </consume>
+  </item>
+
+    % Item 7 - Gun
+  <item>
+    <use>
+      <name>Gun</name>
+      <desc>Bang, Bang, Pow.</desc>
+      <value>
+        <type>Children</type>
+        <amount>15</amount>
+      </value>
+      <actmess>You shout "Give me all the money!" The vault in the back opens.</actmess>
+      <actar>16</actar> 
+      <rule>16,u,17</rule> 
+    </use>
+  </item>
+
+    % Item 8 - Rock
+  <item>
+    <use>
+      <name>Rock</name>
+      <desc>It is a rock. It could be used to smash a window.</desc>
+      <value>
+        <type>Children</type>
+        <amount>1</amount>
+      </value>
+      <actmess>You throw the rock through the window, granting entry to the house.</actmess>
+      <actar>7</actar>
+      <rule>7,u,11</rule>
+    </use>
+  </item>
+
+    % Item 9 - House Key
+  <item>
+    <use>
+      <name>House Key</name>
+      <desc>It is the key to the house on street 4.</desc>
+      <value>
+        <type>Children</type>
+        <amount>1</amount>
+      </value>
+      <actmess>You unlock the door to the house.</actmess>
+      <actar>7</actar>
+      <rule>7,u,11</rule>
+    </use>
+  </item>
+
+    % Item 10 - Fentanyl
+  <item>
+    <consume>
+      <name>Fentanyl</name>
+      <desc>It's drugs.</desc>
+      <value>
+        <type>Children</type>
+        <amount>50</amount>
+      </value>
+      <actmess>You have chosen to eat a syringe full of drugs. What did you expect?</actmess>
+      <actar>0</actar>
+      <effect>0,2147483647</effect>
+    </consume>
+  </item>
+
+    % Item 11 - Meth
+  <item>
+    <use>
+      <name>Meth</name>
+      <desc>It's drugs. Usable.</desc>
+      <value>
+        <type>Children</type>
+        <amount>10</amount>
+      </value>
+      <actmess>You don't feel so good after using that item.</actmess>
+      <actar>8</actar>
+      <rule>8,u,21</rule>
+      <rule>8,d,21</rule>
+      <rule>8,l,21</rule>
+      <rule>8,r,21</rule>
+    </use>
+  </item>
+
+    % Item 12 - Coke
+  <item>
+    <basic>
+      <name>Coke</name>
+      <desc>It's drugs.</desc>
+      <value>
+        <type>USD</type>
+        <amount>100</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 13 - Freedom
+  <item>
+    <basic>
+      <name>Freedom</name>
+      <desc>Unobtainable.</desc>
+      <value>
+        <type>Children</type>
+        <amount>2147483647</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 14 - Little Suzy
+  <item>
+    <basic>
+      <name>Little Suzy</name>
+      <desc>She says she misses her mom.</desc>
+      <value>
+        <type>Human Chunks</type>
+        <amount>10</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 15 - Dead Body
+  <item>
+    <basic>
+      <name>Dead Body</name>
+      <desc>Unobtainable.</desc>
+      <value>
+        <type>Blackmail</type>
+        <amount>10</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 16 - Severed Leg
+  <item>
+    <basic>
+      <name>Severed Leg</name>
+      <desc>Unobtainable.</desc>
+      <value>
+        <type>Blackmail</type>
+        <amount>2</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 17 - Severed Head
+  <item>
+    <basic>
+      <name>Severed Head</name>
+      <desc>Unobtainable.</desc>
+      <value>
+        <type>Blackmail</type>
+        <amount>4</amount>
+      </value>
+    </basic>
+  </item>
+
+    % Item 18 - Shepards Meat Pie
+  <item>
+    <consume>
+      <name>Shepards Meat Pie</name>
+      <desc>It smells better than it looks.</desc>
+      <value>
+        <type>Human Chunks</type>
+        <amount>3</amount>
+      </value>
+      <actmess>There was a finger in it.</actmess>
+      <actar>0</actar>
+      <effect>10,0</effect>
+      <effect>0,-20</effect>
+    </consume>
+  </item>
+
+    % Item 19 - Cheeseburger Meat Pie
+  <item>
+    <consume>
+      <name>Cheeseburger Meat Pie</name>
+      <desc>It smells better than it looks.</desc>
+      <value>
+        <type>Human Chunks</type>
+        <amount>3</amount>
+      </value>
+      <actmess>There was a finger in it.</actmess>
+      <actar>0</actar>
+      <effect>10,0</effect>
+      <effect>0,-20</effect>
+    </consume>
+  </item>
+
+    % Item 20 - Not Human Meat Pie
+  <item>
+    <consume>
+      <name>Not Human Meat Pie</name>
+      <desc>It smells better than it looks.</desc>
+      <value>
+        <type>Human Chunks</type>
+        <amount>3</amount>
+      </value>
+      <actmess>Tastes like pork.</actmess>
+      <actar>0</actar>
+      <effect>20,0</effect>
+    </consume>
+  </item>
+
+% NPCs
+
+    % NPC 1 - Beggar 
+    <npc>
+        <generic>
+            <name>Beggar</name>
+            <dialogue>Spare some change?</dialogue>
+            <star>3</star>
+        </generic>
+    </npc>
+
+    % NPC 2 - Nurse
+    <npc>
+        <generic>
+            <name>Nurse</name>
+            <dialogue>Take your medicine and behave.</dialogue>
+            <star>1</star>
+        </generic>
+    </npc>
+
+    % NPC 3 - Policeman
+    <npc>
+        <generic>
+            <name>Policeman</name>
+            <dialogue>Move along, citizen.</dialogue>
+            <star>4</star>
+        </generic>
+    </npc>
+
+    % NPC 4 - Wizard (TalkQuest)
+    <npc>
+        <questgiver>
+            <name>Wizard</name>
+            <dialogue>There is a mighty dragon that must be slain.</dialogue>
+            <star>2</star>
+            <cpldialogue>Please leave.</cpldialogue>
+            <quest>
+                <talk>
+                    <name>Slay the Dragon</name>
+                    <desc>You should probably speak to the wizard again.</desc>
+                    <npc>4</npc>
+                </talk>
+            </quest>
+            <currencyrewards>
+                <value>
+                    <type>Children</type>
+                    <amount>10</amount>
+                </value>
+            </currencyrewards>
+            <itemrewards>6</itemrewards>
+        </questgiver>
+    </npc>
+
+
+    % NPC 5 - Mortician (Shopkeeper)
+    <npc>
+        <shopkeeper>
+            <name>Mortician</name>
+            <dialogue>Care for a meat pie?</dialogue>
+            <star>10</star>
+            <shop>4</shop>
+        </shopkeeper>
+    </npc>
+
+    % NPC 6 - Bank Teller
+    <npc>
+        <generic>
+            <name>Bank Teller</name>
+            <dialogue>Your ass is broke, leave.</dialogue>
+            <star>16</star>
+        </generic>
+    </npc>
+
+    % NPC 7 - Junkie (ExploreQuest)
+    <npc>
+        <questgiver>
+            <name>Junkie</name>
+            <dialogue>You should check out the black market, top-shelf quality kids.</dialogue>
+            <star>9</star>
+            <cpldialogue>Don't they have great deals on children?</cpldialogue>
+            <quest>
+                <explore>
+                    <name>Great Values</name>
+                    <desc>Find and explore the black market.</desc>
+                    <area>13</area>
+                </explore>
+            </quest>
+            <currencyrewards>
+                <value>
+                    <type>Children</type>
+                    <amount>1</amount>
+                </value>
+            </currencyrewards>
+            <itemrewards>7</itemrewards>
+        </questgiver>
+    </npc>
+
+
+    % NPC 8 - Random Woman (FetchQuest)
+    <npc>
+        <questgiver>
+            <name>Random Woman</name>
+            <dialogue>Please help, my little Suzy has been lost. Please find her.</dialogue>
+            <star>16</star>
+            <cpldialogue>Thanks a lot, my boss was going to kill me for losing her. Take this house key.</cpldialogue>
+            <quest>
+                <fetch>
+                    <name>Find Little Suzy</name>
+                    <desc>Poor little Suzy is lost. Find her and return her to her "family."</desc>
+                    <item>14</item>
+                </fetch>
+            </quest>
+            <currencyrewards></currencyrewards>
+            <itemrewards>9</itemrewards>
+        </questgiver>
+    </npc>
+
+    % NPC 9 - Prostitute (TalkQuest)
+    <npc>
+        <questgiver>
+            <name>Prostitute</name>
+            <dialogue>Have you been by the morgue yet? The mortician sells some amazing pies.</dialogue>
+            <star>12</star>
+            <cpldialogue>Meat pies always get me in the mood. Woohoo...</cpldialogue>
+            <quest>
+                <talk>
+                    <name>Interesting Cuisine</name>
+                    <desc>Talk to the mortician about their meat pies.</desc>
+                    <npc>5</npc>
+                </talk>
+            </quest>
+            <currencyrewards>
+                <value>
+                    <type>STDs</type>
+                    <amount>3</amount>
+                </value>
+            </currencyrewards>
+            <itemrewards>10</itemrewards>
+        </questgiver>
+    </npc>
+
+    % NPC 10 - Depressed Man (ExploreQuest)
+    <npc>
+        <questgiver>
+            <name>Depressed Man</name>
+            <dialogue>I think I am going to jump.</dialogue>
+            <star>12</star>
+            <cpldialogue>Don't they have great deals on children?</cpldialogue>
+            <quest>
+                <explore>
+                    <name>Sweet Release</name>
+                    <desc>You can definitely make that jump.</desc>
+                    <area>15</area>
+                </explore>
+            </quest>
+            <currencyrewards></currencyrewards>
+            <itemrewards>13</itemrewards>
+        </questgiver>
+    </npc>
+
+    % NPC 11 - Child Seller (Shopkeeper)
+    <npc>
+        <shopkeeper>
+            <name>Child Seller</name>
+            <dialogue>Fresh kids, only the best.</dialogue>
+            <star>13</star>
+            <shop>2</shop>
+        </shopkeeper>
+    </npc>
+
+    % NPC 12 - Drug Dealer (Shopkeeper)
+    <npc>
+        <shopkeeper>
+            <name>Drug Dealer</name>
+            <dialogue>Got the good stuff right here.</dialogue>
+            <star>8</star>
+            <shop>3</shop>
+        </shopkeeper>
+    </npc>
+
+    % NPC 13 - Meth Buyer (FetchQuest)
+    <npc>
+        <questgiver>
+            <name>Meth Buyer</name>
+            <dialogue>Hey man, got meth?</dialogue>
+            <star>9</star>
+            <cpldialogue>Thanks for the meth. Got any more?</cpldialogue>
+            <quest>
+                <fetch>
+                    <name>Mysterious Substance</name>
+                    <desc>Procure some meth.</desc>
+                    <item>11</item>
+                </fetch>
+            </quest>
+            <currencyrewards>
+                <value>
+                    <type>Children</type>
+                    <amount>5</amount>
+                </value>
+            </currencyrewards>
+            <itemrewards>8</itemrewards>
+        </questgiver>
+    </npc>
+
+% Shops 
+
+    % Shop 1 - Morgue 
+    <shop>
+        <items>15,16,17</items>
+    </shop>
+
+    % Shop 2 - Child Seller
+    <shop>
+        <items>14</items>
+    </shop>
+
+    % Shop 3 - Drug Dealer
+    <shop>
+        <items>12,11</items>
+    </shop>
+
+    % Shop 4 - Mortician 
+    <shop>
+        <items>18,19,20</items>
+    </shop>
+
+</game>
+
+
+
+
+
+
+
+
+
